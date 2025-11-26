@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yakanksha - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Yakanksha Kesavapatnam</h2>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="btn btn-outline btn-sm">
+                    <i class="fas fa-download"></i>
+                 <a href="https://drive.google.com/file/d/1D2_HgYc0ObYMYycXhXVCe3qGNOzwATBg/view?usp=sharing">Resume</a>
+                </button>
+            </div>
+
+            <!-- Mobile menu button -->
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu">
+            <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+            <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+            <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+            <a href="#education" class="mobile-nav-link" data-section="education">Education</a>
+            <a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a>
+            <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+            <button class="btn btn-outline" style="margin-top: 1rem;">
+                <i class="fas fa-download"></i>
+                 <a href="https://drive.google.com/file/d/1D2_HgYc0ObYMYycXhXVCe3qGNOzwATBg/view?usp=sharing">Resume</a>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="badge">Available for new opportunities</div>
+                        <h1>Hi, I'm <span class="text-primary">Yakanksha </span></h1>
+                        <h2 class="hero-subtitle">Full Stack Developer</h2>
+                        <p class="hero-description">
+                            I create beautiful, responsive web applications with modern technologies. 
+                            Passionate about clean code, user experience, and bringing ideas to life 
+                            through innovative digital solutions.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary btn-lg" onclick="scrollToSection('about')">
+                                Get to know me
+                                <i class="fas fa-arrow-down"></i>
+                            </button>
+                            <button class="btn btn-outline btn-lg">
+                                <i class="fas fa-download"></i>
+                                <a href="https://drive.google.com/file/d/1D2_HgYc0ObYMYycXhXVCe3qGNOzwATBg/view?usp=sharing"> Download Resume</a>
+                            </button>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/YAKANKSHAKESAVAPATNAM" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/yakanksha-k-134252291/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="mailto:yakankshakesavapatnam@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="./Profile.jpg" alt="Yakanksha Developer">
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <p class="section-subtitle">
+                        I'm a passionate full-stack developer who loves creating digital experiences 
+                        that make a difference.
+                    </p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="./Busy at the Laptop.png" alt="Developer workspace">
+                    </div>
+                    <div class="about-text">
+                        <div class="about-journey">
+                            <h2>My Journey</h2>
+                            <p>
+                               I started my journey in computer science with curiosity and passion for building things from scratch. 
+                               From creating small web pages using HTML, CSS, and JavaScript, I gradually moved on to developing interactive projects.
+                            </p>
+                            <p>
+                                I believe in continuous learning and staying up-to-date with the latest 
+                                technologies. My goal is to combine these skills to create impactful and user-friendly solutions.
+                            </p>
+                        </div>
+
+                        <div class="highlights">
+                            <h4>What I Bring to the Table</h4>
+                            <div class="highlight-grid">
+                                <div class="highlight-card">
+                                    <p>Strong foundation in HTML, CSS and JavaScript</p>
+                                </div>
+                                <div class="highlight-card">
+                                    <p>Hands-on experience with 3+ projects (including a fun Snake Game)</p>
+                                </div>
+                                <div class="highlight-card">
+                                    <p>Currently Learning Full-Stack Development.</p>
+                                </div>
+                                <div class="highlight-card">
+                                    <p>Passionate about clean, maintainable code</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interests">
+                            <h3>Beyond Coding</h3>
+                            <br>
+                            <div class="badge-container">
+                                <span class="badge">Photography</span><hr>
+                                 <span class="badge">Painting</span><hr>
+                                <span class="badge">Crafting</span><hr>
+                                <span class="badge">Drawing</span><hr>
+                                <span class="badge">Traveling</span><hr>
+                                <span class="badge">Cooking</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Skills & Expertise</h2>
+                    <p class="section-subtitle">
+                        A comprehensive toolkit built through years of hands-on experience 
+                        and continuous learning.
+                    </p>
+                </div>
+
+                <div class="skills-content">
+                    <div class="technical-skills">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Technical Skills</h3>
+                            </div>
+                            <div class="card-content">                   
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>HTML</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>CSS</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                 <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>JavaScript</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>React</span>
+                                        <span>70%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 70%"></div>
+                                    </div>
+                                </div>
+                                 <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>C</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>JAVA</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>SQL</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>AWS/Cloud Services</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-sidebar">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Tools & Technologies</h3>
+                            </div>
+                            <div class="card-content">
+                                <div class="badge-container">
+                                    <span class="badge badge-outline">VS Code</span>
+                                    <span class="badge badge-outline">Git</span>
+                                    <!-- <span class="badge badge-outline">Docker</span> -->
+                                    <span class="badge badge-outline">Ms Excel</span>
+                                     <span class="badge badge-outline">Ms Word</span> 
+                                     <span class="badge badge-outline">Ms PowerPoint</span>
+                                    <!-- <span class="badge badge-outline">Jira</span>
+                                    <span class="badge badge-outline">Webpack</span>
+                                    <span class="badge badge-outline">Tailwind CSS</span>
+                                    <span class="badge badge-outline">Material-UI</span>
+                                    <span class="badge badge-outline">Prisma</span> --> 
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Soft Skills</h3>
+                            </div>
+                            <div class="card-content">
+                                <div class="soft-skills-list">
+                                    <div class="soft-skill-item">
+                                        <div class="skill-dot"></div>
+                                        <span>Problem Solving</span>
+                                    </div>
+                                    <div class="soft-skill-item">
+                                        <div class="skill-dot"></div>
+                                        <span>Team Leadership</span>
+                                    </div>
+                                    <div class="soft-skill-item">
+                                        <div class="skill-dot"></div>
+                                        <span>Communication</span>
+                                    </div>
+                                    <div class="soft-skill-item">
+                                        <div class="skill-dot"></div>
+                                        <span>Time Management</span>
+                                    </div>
+                                    <div class="soft-skill-item">
+                                        <div class="skill-dot"></div>
+                                        <span>Adaptability</span>
+                                    </div>
+                                    <div class="soft-skill-item">
+                                        <div class="skill-dot"></div>
+                                        <span>Continuous Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certifications">
+                    <h3>Certifications & Achievements</h3>
+                    <div class="cert-grid">
+                        <div class="cert-card">
+                            <div class="cert-icon">AWS</div>
+                            <h4>AWS Certified AI Practitioner</h4>
+                            <p>Issue Date- July 6, 2025</p>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">FSD</div>
+                            <h4>Frontend Development</h4>
+                            <p>Cisco Networking Academy</p>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">⭐</div>
+                            <h4>C programming</h4>
+                            <p>Cisco Networking Academy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Education</h2>
+                    <p class="section-subtitle">
+                        Strong academic foundation combined with continuous learning and 
+                        professional development.
+                    </p>
+                </div>
+
+                <div class="education-content">
+                    <div class="formal-education">
+                        <div class="section-title">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Formal Education</h3>
+                        </div>
+
+                        <div class="education-item">
+                            <div class="card">
+                                <div class="card-content">
+                                    <div class="education-header">
+                                        <div class="education-info">
+                                            <h4>Bachelor of Technology in AIML.</h4>
+                                            <p class="institution">Aditya University, Surampalem</p>
+                                        </div>
+                                        <div class="education-meta">
+                                            <span class="badge">2023 - 2027</span>
+                                            <p class="gpa">GPA: 8.2/10</p>
+                                        </div>
+                                    </div>
+                                    <div class="highlights">
+                                        <h5>Key Highlights:</h5>
+                                        <ul>
+                                            <li>Specialized in Machine Learning and Web Technologies</li>
+                                            <li>Strong Foundation in Web Development(HTML, CSS, JavaScript)</li>
+                                            <li>Learning Full-Stack Development</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="education-item">
+                            <div class="card">
+                                <div class="card-content">
+                                    <div class="education-header">
+                                        <div class="education-info">
+                                            <h4>Intermediate (MPC)</h4>
+                                            <p class="institution">Gurajada Gayatri College, Srikakulam</p>
+                                        </div>
+                                        <div class="education-meta">
+                                            <span class="badge">2021 - 2023</span>
+                                            <p class="gpa">GPA: 9.5/10</p>
+                                        </div>
+                                    </div>
+                                    <div class="highlights">
+                                        <h5>Key Highlights:</h5>
+                                        <ul>
+                                            <li>Focused on Mathematics, Physics, and Chemistry</li>
+                                            <li>President of  Science Club</li>
+                                            
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="additional-learning">
+                        <div class="section-title">
+                            <i class="fas fa-book-open"></i>
+                            <h3>Continuous Learning</h3>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-content">
+                                <h4>Additional Courses & Certifications</h4>
+                                <div class="course-list">
+                                    <div class="course-item">
+                                        <i class="fas fa-award"></i>
+                                        <span>Frontend development</span>
+                                    </div>
+                                    <div class="course-item">
+                                        <i class="fas fa-award"></i>
+                                        <span>SQL</span>
+                                    </div>
+                                    <div class="course-item">
+                                        <i class="fas fa-award"></i>
+                                        <span>AWS AI Practitioner</span>
+                                    </div>
+                                    <div class="course-item">
+                                        <i class="fas fa-award"></i>
+                                        <span>C Programming</span>
+                                    </div>
+                                    <div class="course-item">
+                                        <i class="fas fa-award"></i>
+                                        <span>Java</span>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-content">
+                                <h4>Notable Academic Projects</h4>
+                                <div class="project-list">
+                                    <div class="academic-project">
+                                        <br>
+                                    <h5>Travel Journal Timeline</h5>
+                                        <p>Developed a web application using HTML,CSS and JavaScript to allow users to document and share their travel experiences.</p>
+                                    </div>
+                                    <div class="academic-project">
+                                        <h5>UniLink</h5>
+                                        <p>Developed a social media platform for university students to connect and share resources.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <p class="section-subtitle">
+                        A selection of recent work that showcases my skills and passion for 
+                        creating innovative solutions.
+                    </p>
+                </div>
+
+                <!-- Featured Projects -->
+                <div class="featured-projects">
+                    <div class="featured-project">
+                        <div class="card">
+                            <div class="project-content">
+                                <div class="project-image">
+                                    <img src="./Travelling Vocabulary Worksheets for Kids • 7ESL.jpg" alt="E-Commerce Dashboard">
+                                </div>
+                                <div class="project-info">
+                                    <div class="project-badges">
+                                        <span class="badge">Frontend</span>
+                                        <span class="badge badge-outline">Featured</span>
+                                    </div>
+                                    <h3>Travel Journal Timeline</h3>
+                                    <p>A web application for users to document and share their travel experiences through a timeline format.
+                                        It shows creativity and storytelling through an interactive interface.
+                                        A vertical or horizontal layout that tells a travel story with dates,places,photos and quotes.</p>
+                                    <div class="tech-stack">
+                                        <span class="badge badge-outline">HTML</span>
+                                        <span class="badge badge-outline">Pseudo-elements</span>
+                                        <span class="badge badge-outline">JavaScript</span>
+                                        <span class="badge badge-outline">Timeline Layout</span>
+                                        <span class="badge badge-outline">Responsive Design</span>
+                                    </div>
+                                    <div class="project-links">
+                                        <button class="btn btn-outline btn-sm">
+                                            <i class="fas fa-external-link-alt"></i>
+                                           <a href="https://yakankshakesavapatnam.github.io/Travel_journal_timeline/" >Live Demo</a>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm">
+                                            <i class="fab fa-github"></i>
+                                           <a href="https://github.com/YAKANKSHAKESAVAPATNAM/Travel_journal_timeline" >Code</a>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-project featured-project-reverse">
+                        <div class="card">
+                            <div class="project-content">
+                                <div class="project-info">
+                                    <div class="project-badges">
+                                        <span class="badge">Web-Design</span>
+                                        <span class="badge badge-outline">Featured</span>
+                                    </div>
+                                    <h3>UniLink- all in one student companion</h3>
+                                
+                                    <p>UniLink- a smart interactive web platform that brings together everything a student needs in one place. It combines wellness tracking, idea sharing, resume building, 
+                                        book trading, Hackathons and even weekly brain games-all from one platform. </p>
+                                    <div class="tech-stack">
+                                        <span class="badge badge-outline">HTML</span>
+                                        <span class="badge badge-outline">JavaScript</span>
+                                        <span class="badge badge-outline">CSS</span>
+                                         <span class="badge badge-outline">Responsive Design</span>
+                                        
+                                        
+                                    </div>
+                                    <div class="project-links">
+                                        <button class="btn btn-outline btn-sm">
+                                            <i class="fas fa-external-link-alt"></i>
+                                           <a href="https://unilinkforall.netlify.app/home">Live Demo</a> 
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm">
+                                            <i class="fab fa-github"></i>
+                                            Code
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="project-image">
+                                    <img src="./unilink.png" alt="Social Media Analytics Tool">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Projects Grid -->
+                <div class="other-projects">
+                    <h3>Other Notable Projects</h3>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="card">
+                                <div class="project-image">
+                                    <img src="./Hand drawn memory game card _ Free Vector.jpg" alt="Task Management App">
+                                    <span class="badge project-category">Web App</span>
+                                </div>
+                                <div class="card-content">
+                                    <h4>Memory Matching Game</h4>
+                                    <p>A fun and interactive memory matching game built with pure HTML, CSS and JavaScript.</p>
+                                    <div class="tech-stack">
+                                        <span class="badge badge-outline">HTML</span>
+                                        <span class="badge badge-outline">CSS</span>
+                                        <span class="badge badge-outline">JavaScript</span>
+                                        <span class="badge badge-outline">+1</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <button class="btn btn-outline btn-sm">
+                                            <i class="fas fa-external-link-alt"></i>
+                                          <a href="https://yakankshakesavapatnam.github.io/Memory-Match/"> Demo</a>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm">
+                                            <i class="fab fa-github"></i>
+                                           <a href="https://github.com/YAKANKSHAKESAVAPATNAM/Memory-Match"> Code</a>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="card">
+                                <div class="project-image">
+                                    <img src="./rock.jpg" alt="Yakanksha">
+                                    <span class="badge project-category">web-based</span>
+                                </div>
+                                <div class="card-content">
+                                    <h4> RockPaper-Game</h4>
+                                    <p>A fun Rock-Paper-Scissors game with score tracking and instant results- built using  HTML, CSS, and JavaScript.</p>
+                                    <div class="tech-stack">
+                                        <span class="badge badge-outline">HTML</span>
+                                        <span class="badge badge-outline">CSS</span>
+                                        <span class="badge badge-outline">JavaScript</span>
+                                       
+                                    </div>
+                                    <div class="project-actions">
+                                        <button class="btn btn-outline btn-sm">
+                                            <i class="fas fa-external-link-alt"></i>
+                                           <a href="https://yakankshakesavapatnam.github.io/RockPaper-Game/"> Demo</a>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm">
+                                            <i class="fab fa-github"></i>
+                                          <a href="https://github.com/YAKANKSHAKESAVAPATNAM/RockPaper-Game/blob/master/index.html"> Code</a>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="card">
+                                <div class="project-image">
+                                    <img src="./snake_game_playing.gif" alt="AI Recipe Generator">
+                                    <span class="badge project-category">web-based</span>
+                                </div>
+                                <div class="card-content">
+                                    <h4>Classic Snake Game 🐍</h4>
+                                    <p>An interactive web-based game created using HTML, CSS, JavaScript for fun and engaging gameplay.</p>
+                                    <div class="tech-stack">
+                                        <span class="badge badge-outline">HTML</span>
+                                        <span class="badge badge-outline">CSS</span>
+                                        <span class="badge badge-outline">JavaScript</span>
+                                        <span class="badge badge-outline">+2</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <button class="btn btn-outline btn-sm">
+                                            <i class="fas fa-external-link-alt"></i>
+                                          <a href="https://yakankshakesavapatnam.github.io/Snakegame/"> Demo</a>
+                                        </button>
+                                        <button class="btn btn-ghost btn-sm">
+                                            <i class="fab fa-github"></i>
+                                            <a href="https://github.com/YAKANKSHAKESAVAPATNAM/Snakegame/blob/Main/index.html"> Code</a>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="projects-cta">
+                    <p>Interested in seeing more of my work?</p>
+                    <button class="btn btn-outline">
+                        <i class="fab fa-github"></i>
+                     <a href="https://github.com/YAKANKSHAKESAVAPATNAM?tab=repositories"  > View All Projects on GitHub</a>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p class="section-subtitle">
+                        I'm always open to discussing new opportunities, interesting projects, 
+                        or just having a chat about technology.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-form-section">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Send me a message</h3>
+                            </div>
+                            <div class="card-content">
+                                <form class="contact-form">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="firstName">First Name</label>
+                                            <input type="text" id="firstName" placeholder="Yakanksha">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="lastName">Last Name</label>
+                                            <input type="text" id="lastName" placeholder="Kesavapatnam">
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email" placeholder="yakankshakesavapatnam@gmail.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="subject">Subject</label>
+                                        <input type="text" id="subject" placeholder="Project inquiry">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="message">Message</label>
+                                        <textarea id="message" rows="6" placeholder="Tell me about your project or just say hello!"></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-full">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Send Message
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-section">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Contact Information</h3>
+                            </div>
+                            <div class="card-content">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Email</p>
+                                        <a href="mailto:yakankshakesavapatnam@gmail.com">yakankshakesavapatnam@gmail.com</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Phone</p>
+                                        <a href="tel:+919937070222">+91 9937070222</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Location</p>
+                                        <span>Srikakulam</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Follow Me</h3>
+                            </div>
+                            <div class="card-content">
+                                <div class="social-contact">
+                                    <a href="#" class="social-contact-item">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-github"></i>
+                                        </div>
+                                        <div class="contact-details">
+                                            <p class="contact-label">GitHub</p>
+                                            <span>@YAKANKSHAKESAVAPATNAM</span>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="social-contact-item">
+                                        <div class="contact-icon">
+                                            <i class="fab fa-linkedin"></i>
+                                        </div>
+                                        <div class="contact-details">
+                                            <p class="contact-label">LinkedIn</p>
+                                            <span>/in/yakanksha-k</span>
+                                        </div>
+                                    </a>
+                                    <a href="#" class="social-contact-item">
+                                        <div class="contact-icon">
+                                            <i class="fas fa-envelope"></i>
+                                        </div>
+                                        <div class="contact-details">
+                                            <p class="contact-label">Mail</p>
+                                            <span>yakankshakesavapatnam@gmail.com</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card availability-card">
+                            <div class="card-content">
+                                <h4>Let's work together!</h4>
+                                <p>I'm open to collaboration on exciting projects.</p>
+                                <div class="availability-status">
+                                    <div class="status-dot"></div>
+                                    <span>Available now</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Yakanksha Developer</h3>
+                    <p>
+                        Full Stack Developer passionate about creating innovative web solutions 
+                        and bringing ideas to life through clean, efficient code.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://github.com/YAKANKSHAKESAVAPATNAM" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/yakanksha-k-134252291/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:yakankshakesavapatnam@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <nav class="footer-nav">
+                        <a href="#about" onclick="scrollToSection('about')">About</a>
+                        <a href="#skills" onclick="scrollToSection('skills')">Skills</a>
+                        <a href="#projects" onclick="scrollToSection('projects')">Projects</a>
+                        <a href="#contact" onclick="scrollToSection('contact')">Contact</a>
+                    </nav>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Get In Touch</h4>
+                    <div class="footer-contact-info">
+                        <p>Ichchapuram, Srikakulam Dist</p>
+                        <a href="mailto:yakankshakesavapatnam@gmail.com">yakankshakesavapatnam@gmail.com</a>
+                        <a href="tel:+919937070222">+91 9937070222</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2027 Yakanksha Kesavapatnam</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>
